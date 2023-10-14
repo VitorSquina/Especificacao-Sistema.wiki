@@ -104,15 +104,51 @@ PDV
    R2.9 Enviar os dados para o retaguarda para controle;<br>
 
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+    <thead style="width: 25%; border: 2px solid black;">
+        <th style="width: 25%; border: 2px solid black;">
+            Usuários
+        </th>
+        <th style="width: 25%; border: 2px solid black;">
+            Descrição
+        </th>
+    </thead>
+    <tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                Clientes:
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                Os clientes terão acesso ao estabelecimento podendo entrar e sair do estabelecimento, selecionar os itens que pretende comprar e em seguida levar até o caixa para poder efetivar a compra, o cliente pode ser qualquer pessoa que estejam interessadas a comprar no estabelecimento.<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                OPERADOR DE CAIXA
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                O operador de caixa vai ter o acesso ao sistema de venda onde poderá informar os itens que serão vendidos selecionar o método de pagamento que seria informado e efetivado pelo usuário, o operador também poderá realizar suprimentos e sangrias no caixa todos os dados do caixa serão enviadas para o retaguarda.>br>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+                GERENTE DE SISTEMA
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+                O gerente ou responsável por partes especificas do sistema poderão, dar entrada em notas movimentando estoque, analisar as vendas e compras, a quantidade de itens em estoque, criar promoções, gerar notas de vendas para outras empresas, gerenciar os usuários limitando os acessos.<br>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-*Clientes:*<br>
-Os clientes terão acesso ao estabelecimento podendo entrar e sair do estabelecimento, selecionar os itens que pretende comprar e em seguida levar até o caixa para poder efetivar a compra, o cliente pode ser qualquer pessoa que estejam interessadas a comprar no estabelecimento.<br>
 
-*OPERADOR DE CAIXA*<br>
-O operador de caixa vai ter o acesso ao sistema de venda onde poderá informar os itens que serão vendidos selecionar o método de pagamento que sera informado e efetivado pelo usuário, o operador também poderá realizar suprimentos e sangrias no caixa todos os dados do caixa serão enviadas para o retaguarda.>br>
 
-*GERENTE DE SISTEMA*<br>
-O gerente ou responsável por partes especificas do sistema poderão, dar entrada em notas movimentando estoque, analisar as vendas e compras, a quantidade de itens em estoque, criar promoções, gerar notas de vendas para outras empresas, gerenciar os usuários limitando os acessos.<br>
+
+
+
+
+
+
 ## 
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 A DEFINIR <br>
@@ -215,41 +251,5 @@ NÃO CONSEGUI COLOCAR IMAGEM
 
 
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
-    <thead style="width: 25%; border: 2px solid black;">
-        <th style="width: 25%; border: 2px solid black;">
-            Usuários
-        </th>
-        <th style="width: 25%; border: 2px solid black;">
-            Descrição
-        </th>
-    </thead>
-    <tbody style="width: 25%; border: 2px solid black;">
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Clientes:
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os usuários finais que acessam o sistema para fazer pedidos de lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de fazer pedidos de lanches. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de fazer pedidos de lanches, como selecionar itens, personalizar pedidos e acompanhar o status dos pedidos.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por receber os pedidos dos clientes e gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo de negócio de atendimento de pedidos de lanches e sejam proficientes em informática para realizar suas tarefas diárias.
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio.  Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
-            </td>
-        </tr>
-    </tbody>
-</table>
 
 

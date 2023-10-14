@@ -264,7 +264,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
          </tr>
          <tr>
             <td style="width: 25%; border: 2px solid black;">
-              4 - Pagar o pedido
+              4 - Pagar a compra
             </td>
             <td style="width: 25%; border: 2px solid black;">
               5 - Fornecer recibo
@@ -363,7 +363,81 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
   </tbody>
 </table>
 
-
+<thead style="border: 2px solid black;">
+  <th style="border: 2px solid black;">
+    Atores: Gerente de sistema ;<br>
+    Propósito: Gerenciar estoque entradas e saídas;<br>
+    Descrição: O Gerente vai ter acesso aos relatórios e dados de entrada e saída<br>
+    Referência(as funções básicas): R2.10, R2.11, R2.12, R2.13, R2.14, R2.15<br>
+    
+    Sequências Típicas de Eventos:
+  </th>
+</thead>
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+  <thead style="border: 2px solid black;">
+    <th style="border: 2px solid black;">
+      Ação do Ator
+    </th>
+    <th style="border: 2px solid black;">
+      Resposta do Sistema
+    </th>
+  </thead>
+  <tbody style="border: 2px solid black;">
+    <tr>
+      <td style="border: 2px solid black;">
+        1 - Acessar o sistema
+      </td>
+      <td style="border: 2px solid black;">
+        _
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        2 - Verificar as transições
+      </td>
+      <td style="border: 2px solid black;">
+        3 - Fornecer dados e relatorios 
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        4 - Realizar entradas de notas
+      </td>
+      <td style="border: 2px solid black;">
+        5- Movimentar o estoque e alimentar relatorios
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        6- Montar pedidos e gerar notas fiscais
+      </td>
+      <td style="border: 2px solid black;">
+        7 - Gerar Danfe enviar a nfe para a sefaz e enviar e-mail para o cliente da nota
+      </td>
+    </tr>
+    <tr>
+      <td class="bold-title" colspan="2">
+        Exceções:
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        8 - no passo 7 a nota dar erro, por alguma falha na montagem do pedido
+      </td>
+      <td style="border: 2px solid black;">
+        _
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        9 - no passo 4 dar erro na entrada da nota por estar com informações ou dados incorretos 
+      </td>
+      <td style="border: 2px solid black;">
+        _
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 
 ### 

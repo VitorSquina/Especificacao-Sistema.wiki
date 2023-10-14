@@ -213,16 +213,28 @@ Sistema Básico do processo de vendas de um mercado:<br>
 <br>
 Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse de compra, após isso ele se direciona até o caixa onde ocorre o procedimento de:<br>
 
-Escanear os itens - Caixa<br>
-calcular a censa - Caixa<br>[2.2.2.1 Caso de Uso expandido "Solicitar Lanche":](https://github.com/radamesp7/UnoEngenharia-I-2023/wiki#2221-caso-de-uso-expandido-solicitar-lanche)
-Informar forma de pagamento e ser computado no sistema - Cliente, Caixa<br>
-Empacotar os itens - Empacotador<br>
+> Escanear os itens - Caixa<br>
+> calcular a compra - Caixa<br>
+> Informar forma de pagamento e ser computado no sistema - Cliente, Caixa<br>
+> Empacotar os itens - Empacotador<br>
 
-NÃO CONSEGUI COLOCAR IMAGEM
+
 ### 
-### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
-### 
-### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche"
+### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades) Caso de Uso: Registrar Pedido;
+Atores: Cliente, Operador de Caixa, Gerente de Sistema;
+Propósito: Administrar e controlar de forma precisa e certeira o estabelecimento ;
+Descrição: o Sistema é repleto de diversas funções sendo elas:<br>
+
+*CLIENTE E OPERADOR DE CAIXA* <br>
+>  o cliente seleciona os itens de compra que serão registrados e processados pelo operador de caixa, movimentando o estoque dos itens e gerando dados ao retaguarda<br>
+
+*GEERENTE DE SISTEMA* <br>
+>  Vai gerir o sistema controlando entrada e saída e ministrando promoções e outros eventos no estabelecimento<br>
+
+
+Referência(as funções básicas): R.1(inteiro), R.2(inteiro);
+
+### 2.2.2.1 Caso de Uso expandido "
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
 ### 

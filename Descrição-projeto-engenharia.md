@@ -12,7 +12,7 @@
 -> ENGENHEIRO = VITOR MATHEUS SQUINA<br>
 -> DESENVOLVEDOR = VITOR MATHEUS SQUINA<br>
 ## 
-XAXIM 10/10/2005
+XAXIM 10/10/2023
 
 # 1.INTRODUÇÃO
 
@@ -425,15 +425,15 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
         8 - no passo 7 a nota dar erro, por alguma falha na montagem do pedido
       </td>
       <td style="border: 2px solid black;">
-        _
+        9 - Emitir mensagem de erro informando o campo informado incorretamente
       </td>
     </tr>
     <tr>
       <td style="border: 2px solid black;">
-        9 - no passo 4 dar erro na entrada da nota por estar com informações ou dados incorretos 
+        10 - no passo 4 dar erro na entrada da nota por estar com informações ou dados incorretos 
       </td>
       <td style="border: 2px solid black;">
-        _
+        11- Emitir mensagem de erro informando o campo informado incorretamente
       </td>
     </tr>
   </tbody>

@@ -84,7 +84,7 @@ TERMINAL<br>
    R1.7 Cadastrar os itens com preço código etc; <br>
    R1.8 gerenciar as entradas e saídas do sistema; <br>
    R1.9 acompanhar o estoque e validar a necessidades de compra de itens; <br> 
-   R1.10 Controlar o consumo de matéria prima; <br>
+   R1.10 Controlar o consumo de matériaL; <br>
    R1.11 Conhecer o número de clientes atendidos; <br>
    R1.12 cadastrar e ter relatórios de clientes; <br>
    R1.13 Administrar as contas a receber e contas a pagar; <br>
@@ -220,21 +220,96 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
 
 
 ### 
-### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades) Caso de Uso: Registrar Pedido;
-Atores: Cliente, Operador de Caixa, Gerente de Sistema;
-Propósito: Administrar e controlar de forma precisa e certeira o estabelecimento ;
-Descrição: o Sistema é repleto de diversas funções sendo elas:<br>
+### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades) 
 
-*CLIENTE E OPERADOR DE CAIXA* <br>
->  o cliente seleciona os itens de compra que serão registrados e processados pelo operador de caixa, movimentando o estoque dos itens e gerando dados ao retaguarda<br>
-
-*GEERENTE DE SISTEMA* <br>
->  Vai gerir o sistema controlando entrada e saída e ministrando promoções e outros eventos no estabelecimento<br>
-
-
-Referência(as funções básicas): R.1(inteiro), R.2(inteiro);
 
 ### 2.2.2.1 Caso de Uso expandido "
+<thead style="width: 25%; border: 2px solid black;">
+  <th style="width: 25%; border: 2px solid black;">
+    Atores: Cliente, Operador de Caixa, Gerente de Sistema;
+   Propósito: Administrar e controlar de forma precisa e certeira o estabelecimento ;
+   Descrição: o Sistema é repleto de diversas funções sendo elas:<br>
+
+   *CLIENTE E OPERADOR DE CAIXA* <br>
+   >  o cliente seleciona os itens de compra que serão registrados e processados pelo operador de caixa, movimentando o estoque dos itens e gerando dados 
+   ao retaguarda<br>
+
+   *GEERENTE DE SISTEMA* <br>
+   >  Vai gerir o sistema controlando entrada e saída e ministrando promoções e outros eventos no estabelecimento<br>
+
+
+   Referência(as funções básicas): R2.1,R2.2,R2.3,R2.4,R2.9, R1.4.R1.5,R1.6,R1.7,R1.8,R1.9,R1.10
+    <br> 
+    <br>
+    Sequências Típicas de Eventos:
+  </th>
+  </thead>
+  <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+      <thead style="width: 25%; border: 2px solid black;">
+          <th style="width: 25%; border: 2px solid black;">
+              Ação do Ator
+          </th>
+          <th style="width: 25%; border: 2px solid black;">
+              Resposta do Sistema
+          </th>
+      </thead>
+      <tbody style="width: 25%; border: 2px solid black;">
+          <tr>
+              <td style="width: 25%; border: 2px solid black;">
+                  1 - Chegar no balcão para atendimento
+              </td>
+              <td style="width: 25%; border: 2px solid black;">
+              _                             
+              </td>
+          </tr>
+          <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              2 - Solicitar lanche do cardápio e, ou bebida
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              3 - Informar valor do pedido
+            </td>
+         </tr>
+         <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              4 - Pagar o pedido
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              5 - Fornecer recibo
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="bold-title">
+              Exceções:
+            </td>
+        </tr>
+        <tr>
+              <td style="width: 25%; border: 2px solid black;">
+                  6 - No passo 2 e 4 o cliente desiste do pedido.
+              </td>
+              <td style="width: 25%; border: 2px solid black;">
+              _                             
+              </td>
+          </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              7 - No passo 4 não consegue pagar
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              _                             
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 2px solid black;">
+              8 - No passo 2 não tem o lanche
+            </td>
+            <td style="width: 25%; border: 2px solid black;">
+              _                             
+            </td>
+        </tr>
+      </tbody>
+  </table>
+
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
 ### 

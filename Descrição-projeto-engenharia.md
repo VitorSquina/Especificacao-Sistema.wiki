@@ -14,7 +14,7 @@
 ## 
 XAXIM 10/10/2005
 
-## 1.INTRODUÇÃO
+# 1.INTRODUÇÃO
 
 ##  1.1 Resumo do Projeto (Descrição textual)
 O "SISTEMA DE GERENCIA DE ESTABELECIMENTOS- SGDE" se refere ao controle do processo de compra e venda, emissão de notas fiscais gerenciamento de estoque controle fiscal de clientes de funcionários de valores de saída e de entrada, gerenciamento de ponto de venda (PDV) estatísticas e relatórios gerais
@@ -117,3 +117,96 @@ O gerente ou responsável por partes especificas do sistema poderão, dar entrad
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 A DEFINIR <br>
 ## 
+## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de bibliotecas e de subsistemas
+A DEFINIR <br>
+## 
+# 2 Requisitos específicos
+## 2.1 Interfaces externas
+## 
+### 2.1.1 O sistema possui a entrada de notas de onde o sistema consegue alimentar os cadastros de itens e alimentar os estoques conseguindo assim gerar relatórios e administrar o sistema de forma mais precisa. <br>
+
+saída do sistema seriam as notas e cupons fiscais que podem ser emitidos no sistema.<br>
+
+###
+### 2.1.2 Requisitos para interfaces gráficas de usuário
+A DEFINIR 
+## 
+## 2.2 Requisitos funcionais
+## 
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+![](file:///C:/Users/vitor/Pictures/Captura%20de%20tela%202023-10-13%20225940.png)
+@startuml
+left to right direction
+actor Cliente as c
+
+
+rectangle SistemaDeVenda {<br>
+  usecase "Efetuar as compra" as uc1<br>
+  usecase "Escanear os itens" as uc2<br>
+  usecase "Calcular a venda" as uc3<br>
+  usecase "Formar o Pagamento" as uc4<br>
+  usecase "Empacotar os Itens" as uc5<br>
+  usecase "Acessar o Estabelecimento" as uc6<br>
+}<br>
+<br>
+uc6 - uc1<br>
+c -> uc6<br>
+<br>
+<br>
+uc1 .. uc2<br>
+<br>
+uc3 - uc2<br>
+uc3 -> uc4<br>
+c .. uc4<br>
+<br>
+uc2 --> caixa<br>
+uc3 --> caixa<br>
+uc4 --> caixa<br>
+uc5 --> empacotador<br>
+uc4 -> uc5<br>
+<br>
+caixa --> uc5<br>
+@enduml<br>
+
+
+<br>
+Descrição:<br>
+<br>
+Sistema Básico do processo de vendas de um mercado:<br>
+<br>
+Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse de compra, após isso ele se direciona até o caixa onde ocorre o procedimento de:<br>
+
+Escanear os itens - Caixa<br>
+calcular a censa - Caixa<br>[2.2.2.1 Caso de Uso expandido "Solicitar Lanche":](https://github.com/radamesp7/UnoEngenharia-I-2023/wiki#2221-caso-de-uso-expandido-solicitar-lanche)
+Informar forma de pagamento e ser computado no sistema - Cliente, Caixa<br>
+Empacotar os itens - Empacotador<br>
+
+NÃO CONSEGUI COLOCAR IMAGEM
+### 
+### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+### 
+### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche"
+### 
+### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
+### 
+## 2.3 Requisitos não funcionais
+## 
+### 2.3.1 Requisitos de desempenho
+### 
+### 2.3.2 Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)]
+### 
+### 2.3.3 Restrições ao desenho
+### 
+### 2.3.4 Atributos de Qualidade
+### 
+## 2.4 Objetos/Classes
+## 
+### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
+### 
+### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
+### 
+### 2.4.3 Contratos (das Operações do DSS)
+### 
+### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)
+### 
+# 3 Análise de UCP

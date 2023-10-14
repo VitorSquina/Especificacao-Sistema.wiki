@@ -226,19 +226,11 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
 ### 2.2.2.1 Caso de Uso expandido "
 <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
-    Atores: Cliente, Operador de Caixa, Gerente de Sistema;
-   Propósito: Administrar e controlar de forma precisa e certeira o estabelecimento ;
-   Descrição: o Sistema é repleto de diversas funções sendo elas:<br>
+    Atores: Cliente e Operador de Caixa;<br>
+   Propósito: Registrar os itens para a compra;<br>
+   Descrição: o cliente vai levar os itens ao caixa que serão registrados pelo operador de caixa:<br>
 
-   *CLIENTE E OPERADOR DE CAIXA* <br>
-   >  o cliente seleciona os itens de compra que serão registrados e processados pelo operador de caixa, movimentando o estoque dos itens e gerando dados 
-   ao retaguarda<br>
-
-   *GEERENTE DE SISTEMA* <br>
-   >  Vai gerir o sistema controlando entrada e saída e ministrando promoções e outros eventos no estabelecimento<br>
-
-
-   Referência(as funções básicas): R2.1,R2.2,R2.3,R2.4,R2.9, R1.4.R1.5,R1.6,R1.7,R1.8,R1.9,R1.10
+   Referência(as funções básicas):  R1.1.R1.2,R1.4,R1.9<br>
     <br> 
     <br>
     Sequências Típicas de Eventos:
@@ -256,7 +248,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
       <tbody style="width: 25%; border: 2px solid black;">
           <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  1 - Chegar no balcão para atendimento
+                  1 - Chegar estabelecimento e selecionar os itens de compra
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -264,7 +256,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
           </tr>
           <tr>
             <td style="width: 25%; border: 2px solid black;">
-              2 - Solicitar lanche do cardápio e, ou bebida
+              2 - chegar ao caixa para efetuar a compra entrando em contato com o operador de caixa
             </td>
             <td style="width: 25%; border: 2px solid black;">
               3 - Informar valor do pedido
@@ -285,7 +277,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
         </tr>
         <tr>
               <td style="width: 25%; border: 2px solid black;">
-                  6 - No passo 2 e 4 o cliente desiste do pedido.
+                  6 - No passo 2 e 4 o cliente desiste da compra
               </td>
               <td style="width: 25%; border: 2px solid black;">
               _                             
@@ -299,16 +291,80 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
               _                             
             </td>
         </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              8 - No passo 2 não tem o lanche
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-              _                             
-            </td>
-        </tr>
-      </tbody>
-  </table>
+     </table>
+<br>
+<thead style="border: 2px solid black;">
+  <th style="border: 2px solid black;">
+    Atores: Gerente de sistema e operador de caixa;<br>
+    Propósito: Enviar os dados para o retaguarda;<br>
+    Descrição: O operador vai finalizar o período de vendas do dia e enviar os dados ao sistema<br>
+    Referência(as funções básicas): R2.4, R2.5, R2.6, R2.7, R2.8, R2.9, R2.10<br>
+    <br> 
+    <br>
+    Sequências Típicas de Eventos:
+  </th>
+</thead>
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+  <thead style="border: 2px solid black;">
+    <th style="border: 2px solid black;">
+      Ação do Ator
+    </th>
+    <th style="border: 2px solid black;">
+      Resposta do Sistema
+    </th>
+  </thead>
+  <tbody style="border: 2px solid black;">
+    <tr>
+      <td style="border: 2px solid black;">
+        1 - O operador de caixas vai abrir o período de vendas 
+      </td>
+      <td style="border: 2px solid black;">
+        _
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        2 - o Operador vai efetivar as vendas dentro do período de vendas
+      </td>
+      <td style="border: 2px solid black;">
+        3 - o Operador vai realizar o fechamento do dia encerrando as vendas
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        4 - enviar os dados das vendas ao sistema 
+      </td>
+      <td style="border: 2px solid black;">
+        5- comunicar com o gerente de sistemas 
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        6- analisar as vendas as saídas e entradas 
+      </td>
+      <td style="border: 2px solid black;">
+        7 - Gerar relatórios
+      </td>
+    </tr>
+    <tr>
+      <td class="bold-title" colspan="2">
+        Exceções:
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        8 - No passo 3 o operador esquece de realizar o fechamento de vendas
+      </td>
+      <td style="border: 2px solid black;">
+        _
+      </td>
+    </tr>
+    
+  </tbody>
+</table>
+
+
+
 
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 

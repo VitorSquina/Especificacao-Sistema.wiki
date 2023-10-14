@@ -134,7 +134,8 @@ A DEFINIR
 ## 2.2 Requisitos funcionais
 ## 
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
-![](file:///C:/Users/vitor/Pictures/Captura%20de%20tela%202023-10-13%20225940.png)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/imagem_2023-10-14_093205425.png?raw=true)
+<br>
 @startuml
 left to right direction
 actor Cliente as c

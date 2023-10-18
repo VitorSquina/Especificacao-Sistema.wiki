@@ -173,48 +173,49 @@ A DEFINIR
 ![](https://cdn-0.plantuml.com/plantuml/png/TP9HY-8m483Vyok2xyB5jYg7Y8Vd7Ruj2Fi-EvsLG9f8auBiilzzfpRQfbrVP3BVvqmoqvqFK8UcCW8mk5hkZIORI8ANU4-1li8jqGOnUQWkW2v0oJ4Zwez2r8G1xDcGd9sq3rI1_4lobMm9C_aff6my8NZ6XtSA3N0BLrrgXbofGIKJnIDOOkSOoFgeB19b3mOR0tLiqIbPelnpTSN22voX8XjSbF94YcyQzIeIvm-IzsmSV80tCeHwM6yvLFzJJHRrKtarb8zMenvFOfrqBjbmTdGxzIkPXBDe6ZrIr50vaQ5OPpmDjKX6fYqO_J7PJfPK0svMkYSlL7cw9eja9lKAyIK4olbysvuUqV8HhNkQzs4XRfyZ7rjP_fRtSG_pAp7uCBjKmUfzqLEw589_kbYnkTdeTg8bRRSCL0SMAP22Knt9fYJhI3ubURpGb1JnCbEYVlvJI-AVrYdftnElGDT0jkHgSHrn6sB7sQOotm00)
 <br>
 @startuml
-actor Cliente as c
-actor Caixa as caixa
-actor Empacotador as empacotador
+actor Cliente as c<br>
+actor Caixa as caixa<br>
+actor Empacotador as empacotador<br>
 
-rectangle "Sistema De Venda" {
-  usecase "Efetuar Compra" as uc1 
-  usecase "Escanear Itens" as uc2 
-  usecase "Calcular Venda" as uc3 
-  usecase "Formar Pagamento" as uc4 
-  usecase "Empacotar Itens" as uc5 
-  usecase "Acessar Estabelecimento" as uc6
-  usecase "Gerenciar Estabelecimento" as uc7
-  usecase "Iniciar Compra" as uc8
-  usecase "Adicionar Itens" as uc10
-  usecase "Concluir Itens" as uc11
-  usecase "Selecionar Pagamento" as uc12
-  usecase "Finalizar Compra" as uc13
-  usecase "Sair do Estabelecimento" as uc14
-  usecase "Cancelar Compra" as uc15
+rectangle "Sistema De Venda" {<br>
+  usecase "Efetuar Compra" as uc1<br> 
+  usecase "Escanear Itens" as uc2<br> 
+  usecase "Calcular Venda" as uc3<br> 
+  usecase "Formar Pagamento" as uc4<br> 
+  usecase "Empacotar Itens" as uc5<br> 
+  usecase "Acessar Estabelecimento" as uc6<br>
+  usecase "Gerenciar Estabelecimento" as uc7<br>
+  usecase "Iniciar Compra" as uc8<br>
+  usecase "Adicionar Itens" as uc10<br>
+  usecase "Concluir Itens" as uc11<br>
+  usecase "Selecionar Pagamento" as uc12<br>
+  usecase "Finalizar Compra" as uc13<br>
+  usecase "Sair do Estabelecimento" as uc14<br>
+  usecase "Cancelar Compra" as uc15<br>
 }
 
-c --> uc1
-c --> uc6
-c --> uc8
-c --> uc14
-c --> uc15
-caixa -- uc6 : Gerencia
-caixa -- uc7
-empacotador -- uc5 : Empacota
-empacotador -- uc6
+c --> uc1<br>
+c --> uc6<br>
+c --> uc8<br>
+c --> uc14<br>
+c --> uc15<br>
+caixa -- uc6 : Gerencia<br>
+caixa -- uc7<br>
+empacotador -- uc5 : Empacota<br>
+empacotador -- uc6<br>
 
-uc6 -- uc1 : <<include>>
-uc1 -- uc2 : <<include>> 
-uc2 -- uc3 : <<include>> 
-uc3 -- uc4 : <<include>> 
-uc4 -- uc5 : <<include>> 
-uc5 -- uc6 : <<include>> 
-uc14 -- uc5 : <<include>>
-uc15 -- uc8 : <<include>>
+uc6 -- uc1 : <<include>><br>
+uc1 -- uc2 : <<include>><br> 
+uc2 -- uc3 : <<include>><br> 
+uc3 -- uc4 : <<include>><br> 
+uc4 -- uc5 : <<include>><br> 
+uc5 -- uc6 : <<include>><br> 
+uc14 -- uc5 : <<include>><br>
+uc15 -- uc8 : <<include>><br>
 
-uc6 -- uc4 : <<extend>> Cancela Compra
-@enduml
+uc6 -- uc4 : <<extend>> Cancela Compra<br>
+@enduml<br>
+
 
 <br>
 Descrição:<br>

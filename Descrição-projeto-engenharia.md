@@ -170,7 +170,7 @@ A DEFINIR
 ## 2.2 Requisitos funcionais
 ## 
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/imagem_2023-10-14_093205425.png?raw=true)
+[![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/imagem_2023-10-14_093205425.png?raw=true)](https://cdn-0.plantuml.com/plantuml/png/TP9HY-8m483Vyok2xyB5jYg7Y8Vd7Ruj2Fi-EvsLG9f8auBiilzzfpRQfbrVP3BVvqmoqvqFK8UcCW8mk5hkZIORI8ANU4-1li8jqGOnUQWkW2v0oJ4Zwez2r8G1xDcGd9sq3rI1_4lobMm9C_aff6my8NZ6XtSA3N0BLrrgXbofGIKJnIDOOkSOoFgeB19b3mOR0tLiqIbPelnpTSN22voX8XjSbF94YcyQzIeIvm-IzsmSV80tCeHwM6yvLFzJJHRrKtarb8zMenvFOfrqBjbmTdGxzIkPXBDe6ZrIr50vaQ5OPpmDjKX6fYqO_J7PJfPK0svMkYSlL7cw9eja9lKAyIK4olbysvuUqV8HhNkQzs4XRfyZ7rjP_fRtSG_pAp7uCBjKmUfzqLEw589_kbYnkTdeTg8bRRSCL0SMAP22Knt9fYJhI3ubURpGb1JnCbEYVlvJI-AVrYdftnElGDT0jkHgSHrn6sB7sQOotm00)
 <br>
 @startuml
 left to right direction

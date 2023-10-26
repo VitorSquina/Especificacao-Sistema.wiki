@@ -147,7 +147,7 @@ Descrição:<br>
 o Sitema de gerenciamento funciona apartir da entrada do cliente no estabelecimento, que vai Adicionar os itens para a compra e em seguida se locomover até o caixa para iniciar o pagamento, o caixa por sua vez ira escanear os itens e informar o valor total da venda para o cliente que vai efetivar o pagamento com isso efetivar a compra, após a venda ser finalizada ele é enviada para o gerente, que vai ser responsavel por gerenciar  as vendas juntamente com os pagamentos e gerenciar o estoque dos itens do estabelecimento, além de criar promoções e as gerenciar
 <br>
 <br>
-![](https://cdn-0.plantuml.com/plantuml/png/TP9HY-8m483Vyok2xyB5jYg7Y8Vd7Ruj2Fi-EvsLG9f8auBiilzzfpRQfbrVP3BVvqmoqvqFK8UcCW8mk5hkZIORI8ANU4-1li8jqGOnUQWkW2v0oJ4Zwez2r8G1xDcGd9sq3rI1_4lobMm9C_aff6my8NZ6XtSA3N0BLrrgXbofGIKJnIDOOkSOoFgeB19b3mOR0tLiqIbPelnpTSN22voX8XjSbF94YcyQzIeIvm-IzsmSV80tCeHwM6yvLFzJJHRrKtarb8zMenvFOfrqBjbmTdGxzIkPXBDe6ZrIr50vaQ5OPpmDjKX6fYqO_J7PJfPK0svMkYSlL7cw9eja9lKAyIK4olbysvuUqV8HhNkQzs4XRfyZ7rjP_fRtSG_pAp7uCBjKmUfzqLEw589_kbYnkTdeTg8bRRSCL0SMAP22Knt9fYJhI3ubURpGb1JnCbEYVlvJI-AVrYdftnElGDT0jkHgSHrn6sB7sQOotm00)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/uml.png?raw=true)
 <br>
 @startuml
 actor Cliente as C<br>

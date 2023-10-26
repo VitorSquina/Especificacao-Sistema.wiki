@@ -141,56 +141,61 @@ A DEFINIR
 ## 2.2 Requisitos funcionais
 ## 
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+Descrição:<br>
+<br>
+
+o Sitema de gerenciamento funciona apartir da entrada do cliente no estabelecimento, que vai Adicionar os itens para a compra e em seguida se locomover até o caixa para iniciar o pagamento, o caixa por sua vez ira escanear os itens e informar o valor total da venda para o cliente que vai efetivar o pagamento com isso efetivar a compra, após a venda ser finalizada ele é enviada para o gerente, que vai ser responsavel por gerenciar  as vendas juntamente com os pagamentos e gerenciar o estoque dos itens do estabelecimento, além de criar promoções e as gerenciar
+<br>
+<br>
 ![](https://cdn-0.plantuml.com/plantuml/png/TP9HY-8m483Vyok2xyB5jYg7Y8Vd7Ruj2Fi-EvsLG9f8auBiilzzfpRQfbrVP3BVvqmoqvqFK8UcCW8mk5hkZIORI8ANU4-1li8jqGOnUQWkW2v0oJ4Zwez2r8G1xDcGd9sq3rI1_4lobMm9C_aff6my8NZ6XtSA3N0BLrrgXbofGIKJnIDOOkSOoFgeB19b3mOR0tLiqIbPelnpTSN22voX8XjSbF94YcyQzIeIvm-IzsmSV80tCeHwM6yvLFzJJHRrKtarb8zMenvFOfrqBjbmTdGxzIkPXBDe6ZrIr50vaQ5OPpmDjKX6fYqO_J7PJfPK0svMkYSlL7cw9eja9lKAyIK4olbysvuUqV8HhNkQzs4XRfyZ7rjP_fRtSG_pAp7uCBjKmUfzqLEw589_kbYnkTdeTg8bRRSCL0SMAP22Knt9fYJhI3ubURpGb1JnCbEYVlvJI-AVrYdftnElGDT0jkHgSHrn6sB7sQOotm00)
 <br>
 @startuml
-actor Cliente as C
-actor Caixa as CX
-actor Gerente as G
+actor Cliente as C<br>
+actor Caixa as CX<br>
+actor Gerente as G<br>
 
-rectangle "Sistema de Venda" {
-  usecase "Acessar Estabelecimento" as UC1
-  usecase "Iniciar Compra" as UC2
-  usecase "Adicionar Itens ao Carrinho" as UC3
-  usecase "Iniciar Pagamento" as UC4
-  usecase "Escanear os Itens" as UC5
-  usecase "Informar total da venda" as UC6
-  usecase "Efetivar o pagamento" as UC7
-  usecase "Efetivar a compra" as UC8
-  usecase "Gerenciar vendas" as UC9
-  usecase "Gerenciar pagamentos" as UC10
-  usecase "Gerenciar estoques" as UC11
-  usecase "Cria Promoções" as UC12
-  usecase "Gerencia Promoções" as UC13
+rectangle "Sistema de Venda" {<br>
+  usecase "Acessar Estabelecimento" as UC1<br>
+  usecase "Iniciar Compra" as UC2<br>
+  usecase "Adicionar Itens ao Carrinho" as UC3<br>
+  usecase "Iniciar Pagamento" as UC4<br>
+  usecase "Escanear os Itens" as UC5<br>
+  usecase "Informar total da venda" as UC6<br>
+  usecase "Efetivar o pagamento" as UC7<br>
+  usecase "Efetivar a compra" as UC8<br>
+  usecase "Gerenciar vendas" as UC9<br>
+  usecase "Gerenciar pagamentos" as UC10<br>
+  usecase "Gerenciar estoques" as UC11<br>
+  usecase "Cria Promoções" as UC12<br>
+  usecase "Gerencia Promoções" as UC13<br>
 }
 
-C --> UC1
+C --> UC1<br>
 UC1 ..> UC2  : <<include>>
-UC2 ..> UC3 : <<include>>
-UC3 ..> UC4 : <<include>>
-UC4 ..> CX : <<include>>
-CX --> UC5 : <<extend>>
-UC5 ..> UC6 : <<include>>
-UC6 ..> UC7 : <<extend>>
-C --> UC7 : <<extend>>
-UC7 ..> UC8 : <<include>>
-UC8 --> G
-G --> UC9 : <<extend>>
-UC9 ..> UC10 : <<include>>
-UC10 ..> UC11 : <<include>>
+<br>
+UC2 ..> UC3 : <<include>> <br>
+UC3 ..> UC4 : <<include>> <br>
+UC4 ..> CX : <<include>> <br>
+CX --> UC5 : <<extend>> <br>
+UC5 ..> UC6 : <<include>> <br>
+UC6 ..> UC7 : <<extend>> <br>
+C --> UC7 : <<extend>> <br>
+UC7 ..> UC8 : <<include>> <br>
+
+G --> UC9 : <<extend>> <br>
+UC9 ..> UC10 : <<include>> <br>
+UC10 ..> UC11 : <<include>> <br>
+G --> UC12 : <<include>> <br>
+
+UC12 --> UC13 : <<include>> <br>
+UC12 --> UC6 : <<extend>> <br>
 @enduml
 
-<br>
-Descrição:<br>
-<br>
-Sistema Básico do processo de vendas de um mercado:<br>
-<br>
-Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse de compra, após isso ele se direciona até o caixa onde ocorre o procedimento de:<br>
 
-> Escanear os itens - Caixa<br>
-> calcular a compra - Caixa<br>
-> Informar forma de pagamento e ser computado no sistema - Cliente, Caixa<br>
-> Empacotar os itens - Empacotador<br>
+<br>
+
+
+
 
 
 ### 

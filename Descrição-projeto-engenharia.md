@@ -63,16 +63,16 @@ A DEFINIR<BR>
 ## 1.6 Funções do produto 
 No geral, o sistema deve fazer:<br>
 
-R1.1  Armazenar dados sobre o produto, (marca, preço, linha, sublinha, fornecedor) 
-R1.2  Permitir edições sobre os dados do produto (R1.1).
-R1.3  Armazenar informações sobre as vendas e transações no caixa.
-R1.4  Calcular todos as vendas no caixa e alimentar planilhas.
-R1.5  Gerar informações referentes as vendas em datas ou períodos específicos.
-R1.6  Movimentar estoque dos produtos conforme as vendas no caixa.
-R1.7  Gerar informações de estoques de produtos específicos ou de produtos em um geral.
-R1.8  Gerar promoções com data de inicio e de fim pré-determinadas, na qual os produtos tem seus valores alterados.
-R1.9  Gerar informações referentes as vendas dos itens dentro de uma promoção durante o período da promoção.  
-R1.10  Gerar cupom fiscal
+R1.1  Armazenar dados sobre o produto, (marca, preço, linha, sublinha, fornecedor) <br>
+R1.2  Permitir edições sobre os dados do produto (R1.1).<br>
+R1.3  Armazenar informações sobre as vendas e transações no caixa.<br>
+R1.4  Calcular todos as vendas no caixa e alimentar planilhas.<br>
+R1.5  Gerar informações referentes as vendas em datas ou períodos específicos.<br>
+R1.6  Movimentar estoque dos produtos conforme as vendas no caixa.<br>
+R1.7  Gerar informações de estoques de produtos específicos ou de produtos em um geral.<br>
+R1.8  Gerar promoções com data de inicio e de fim pré-determinadas, na qual os produtos tem seus valores alterados.<br>
+R1.9  Gerar informações referentes as vendas dos itens dentro de uma promoção durante o período da promoção. <br> 
+R1.10  Gerar cupom fiscal. <br>
 
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
@@ -202,9 +202,9 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
   <th style="width: 25%; border: 2px solid black;">
     Atores: Cliente e Operador de Caixa;<br>
    Propósito: Registrar os itens para a compra;<br>
-   Descrição: o cliente vai levar os itens ao caixa que serão registrados pelo operador de caixa:<br>
+   Descrição: o cliente vai levar os itens ao caixa que serão registrados pelo operador de caixa totalizando o valor da venda e após o pagamento gerar o cupom fiscal e finalizar a operação:<br>
 
-   Referência(as funções básicas):  R1.1.R1.2,R1.4,R1.9<br>
+   Referência(as funções básicas):  R1.1.R1.2,R1.3,R1.4,R1.6.R1.10<br>
     <br> 
     <br>
     Sequências Típicas de Eventos:
@@ -241,8 +241,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
               4 - Pagar a compra
             </td>
             <td style="width: 25%; border: 2px solid black;">
-              5 - Fornecer recibo
-            </td>
+              5 - Gerar cupom fiscal            </td>
         </tr>
         <tr>
             <td colspan="2" class="bold-title">
@@ -270,9 +269,9 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
 <thead style="border: 2px solid black;">
   <th style="border: 2px solid black;">
     Atores: Gerente de sistema e operador de caixa;<br>
-    Propósito: Enviar os dados para o retaguarda;<br>
+    Propósito: Enviar os dados para o GERENTE;<br>
     Descrição: O operador vai finalizar o período de vendas do dia e enviar os dados ao sistema<br>
-    Referência(as funções básicas): R2.4, R2.5, R2.6, R2.7, R2.8, R2.9, R2.10<br>
+    Referência(as funções básicas): R1.3, R1.5, R1.6, R1.7<br>
     <br> 
     <br>
     Sequências Típicas de Eventos:
@@ -314,7 +313,7 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
     </tr>
     <tr>
       <td style="border: 2px solid black;">
-        6- analisar as vendas as saídas e entradas 
+        6- analisar as vendas e os pagamentos
       </td>
       <td style="border: 2px solid black;">
         7 - Gerar relatórios
@@ -340,9 +339,9 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
 <thead style="border: 2px solid black;">
   <th style="border: 2px solid black;">
     Atores: Gerente de sistema ;<br>
-    Propósito: Gerenciar estoque entradas e saídas;<br>
-    Descrição: O Gerente vai ter acesso aos relatórios e dados de entrada e saída<br>
-    Referência(as funções básicas): R2.10, R2.11, R2.12, R2.13, R2.14, R2.15<br>
+    Propósito: Criar e gerenciar promoções;<br>
+    Descrição: O Gerente vai conseguir criar promoções e gerenciar as vendas durante a promoção<br>
+    Referência(as funções básicas): R1.8, R1.9<br>
     
     Sequências Típicas de Eventos:
   </th>
@@ -367,26 +366,26 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
     </tr>
     <tr>
       <td style="border: 2px solid black;">
-        2 - Verificar as transições
+        2 - Iniciar promoção
       </td>
       <td style="border: 2px solid black;">
-        3 - Fornecer dados e relatorios 
-      </td>
-    </tr>
-    <tr>
-      <td style="border: 2px solid black;">
-        4 - Realizar entradas de notas
-      </td>
-      <td style="border: 2px solid black;">
-        5- Movimentar o estoque e alimentar relatorios
+        _ 
       </td>
     </tr>
     <tr>
       <td style="border: 2px solid black;">
-        6- Montar pedidos e gerar notas fiscais
+        3 - Incluir itens e preços na promoção
       </td>
       <td style="border: 2px solid black;">
-        7 - Gerar Danfe enviar a nfe para a sefaz e enviar e-mail para o cliente da nota
+        _
+      </td>
+    </tr>
+    <tr>
+      <td style="border: 2px solid black;">
+        4- Definir data de inicio e de termino da promoção
+      </td>
+      <td style="border: 2px solid black;">
+        5- Alterar os valores dos produtos no caixa.
       </td>
     </tr>
     <tr>
@@ -396,20 +395,13 @@ Primeiro o cliente adentra o estabelecimento e seleciona os itens que interesse 
     </tr>
     <tr>
       <td style="border: 2px solid black;">
-        8 - no passo 7 a nota dar erro, por alguma falha na montagem do pedido
+        6 - No passo 4 da promoção o gerente selecionar uma data de termino menor doque a data de inicio
       </td>
       <td style="border: 2px solid black;">
-        9 - Emitir mensagem de erro informando o campo informado incorretamente
+        7 - Gerar mensagem "DATA DE TERMINO SUPERIOR A DATA DE INICIO" assim não gerando a promoção
       </td>
     </tr>
-    <tr>
-      <td style="border: 2px solid black;">
-        10 - no passo 4 dar erro na entrada da nota por estar com informações ou dados incorretos 
-      </td>
-      <td style="border: 2px solid black;">
-        11- Emitir mensagem de erro informando o campo informado incorretamente
-      </td>
-    </tr>
+   
   </tbody>
 </table>
 

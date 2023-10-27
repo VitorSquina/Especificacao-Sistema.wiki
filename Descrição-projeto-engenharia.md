@@ -345,6 +345,7 @@ UC12 --> UC6 : <<extend>> <br>
 
 <thead style="border: 2px solid black;">
   <th style="border: 2px solid black;">
+     Caso de Uso: Gerenciar e criar promoções <br>
     Atores: Gerente de sistema ;<br>
     Propósito: Criar e gerenciar promoções;<br>
     Descrição: O Gerente vai conseguir criar promoções e gerenciar as vendas durante a promoção<br>
@@ -532,6 +533,65 @@ UC12 --> UC6 : <<extend>> <br>
 >|Operador de caixa(ator)|
 >stop
 >@enduml
+
+
+*Caso de uso expandido: Gerenciar e criar promoções* 
+<br>
+<br>
+
+>@startuml<br>
+>!theme cloudscape-design<br>
+><style><br>
+>activityDiagram {<br>
+>FontName arial<br>
+>FontSize 18<br>
+>diamond {<br>
+>BackgroundColor #007FFF<br>
+>FontColor White<br>
+>FontName arial<br>
+>FontSize 25<br>
+>}<br>
+>arrow {<br>
+>FontColor #FF0000<br>
+>FontName arial<br>
+>FontSize 15<br>
+>}<br>
+>partition {<br>
+>FontSize 25<br>
+>RoundCorner 10<br>
+>BackgroundColor #F8F8FF<br>
+>}<br>
+>note {<br>
+>FontColor #000000<br>
+>LineColor #20B2AA<br>
+>BackgroundColor transparent<br>
+>}<br>
+></style><br>
+>' --- Diagrama de Atividades ---<br>
+>|Gerente(ator)|<br>
+>start<br>
+>partition SCL-SCMP{<br>
+>:1 - Abrir a tela de cadastro de promoção;<br>
+>:2 - Verificar promoções ativas;<br>
+>|Gerente(ator)|<br>
+>if (Inserir nova promoção?) then ([Sim])<br>
+>|Gerente(ator)|<br>
+>:3 - Selecionar produtos para as promoções;<br>
+>:4 - Selecionar os valores dos produtos;<br>
+>:5 - Selecionar data de inicio e de termino das promoções;<br>
+>|Sistema|<br>
+>:6 - Atualizar valores de produtos;<br>
+>:7 - Enviar produtos para o caixa;<br>
+>|Caixa|<br>
+>:8 - Recebe atualização de valores dos produtos;<br>
+>stop<br>
+>else ([Não])<br>
+>|Sistema|<br>
+>stop<br>
+>note right: Retorna a tela de consulta<br>
+>endif<br>
+>}<br>
+>@enduml<br>
 
 
 

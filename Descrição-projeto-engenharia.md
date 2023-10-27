@@ -473,7 +473,7 @@ UC12 --> UC6 : <<extend>> <br>
 > |Cliente(ator)|<br>
 > stop<br>
 > @enduml<br>
-<br>
+
 ### 
 ## 2.3 Requisitos não funcionais
 ## 

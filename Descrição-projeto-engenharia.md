@@ -274,6 +274,7 @@ UC12 --> UC6 : <<extend>> <br>
 <br>
 <thead style="border: 2px solid black;">
   <th style="border: 2px solid black;">
+    Caso de Uso: Gerenciar vendas e estoque <br>
     Atores: Gerente de sistema e operador de caixa;<br>
     Propósito: Enviar os dados para o GERENTE;<br>
     Descrição: O operador vai finalizar o período de vendas do dia e enviar os dados ao sistema<br>
@@ -414,7 +415,8 @@ UC12 --> UC6 : <<extend>> <br>
 
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
-*Caso de Uso expandido Registrar e efetivar a compra 2.2.2.1<br>
+*Caso de Uso expandido Registrar e efetivar a compra 2.2.2.1*<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/TL71RXCn4BtxAmPn83cisAHKL4a5JGCh8PMg8WSEYCF8dcmirfwLxGsK95_3f_1ZZ9EL25fgd-nvxysRDpSnOKYTQzIpj257e1lkJDJOKc4esjghwvWU6tgZK2UxjUdndSKwe8ETgjYdUnGI1elDyRcoFmacLyfOTEoDW6vHVwi3TzuikU40pyloTLLLH_Jfv_F69d.png?raw=true)
 > @startuml <br>
 > !theme cloudscape-design <br>
 > <style> <br>
@@ -473,6 +475,61 @@ UC12 --> UC6 : <<extend>> <br>
 > |Cliente(ator)|<br>
 > stop<br>
 > @enduml<br>
+
+*Caso de Uso expandido Gerenciar vendas e estoque 2.2.2.1*<br>
+>@startuml<br>
+>!theme cloudscape-design<br>
+>style><br>
+>activityDiagram {<br>
+>    FontName arial<br>
+>    FontSize 18<br>
+>}<br>
+>partition {<br>
+>    FontSize 25<br>
+>    RoundCorner 10<br>
+>    BackgroundColor #F8F8FF<br>
+>}<br>
+>note {<br>
+>    FontColor #000000<br>
+>    LineColor #20B2AA<br>
+>    BackgroundColor transparent<br>
+>}<br>
+>@</style><br>
+>' --- Diagrama de Atividades ---<br>
+>|Operador de caixa(ator)|<br>
+>start<br>
+>partition SCL-SCMP {<br>
+>    :1 - Inicia o periodo de vendas;<br>
+>    :2 - Realiza as vendas;<br>
+>    |Operador de caixa(ator)|<br>
+>    if (Existem vendas?) then (Sim)<br>
+>        |Sistema|<br>
+>        :3 - Dar baixa no estoque;<br>
+>        :4 - Enviar dados da venda;<br>
+>    else (Não)<br>
+>        |Operador de caixa(ator)|<br>
+>        stop<br>
+>        note right: Não envia informação para o sistema<br>
+>    endif<br>
+>    |Gerente|<br>
+>    :5 - Analisar as vendas;<br>
+>    :6 - Analisar estoques;<br>
+>    |Gerente|<br>
+>    if (É necessário ajustar o estoque?) then (Sim)<br>
+>        |Sistema|<br>
+>        :7 - Atualiza dados de estoque;<br>
+>        stop<br>
+>    else (Não)<br>
+>        |Gerente|<br>
+>        stop<br>
+>        note right: Não envia informação para o sistema<br>
+>    endif<br>
+>}
+>|Operador de caixa(ator)|
+>stop
+>@enduml
+
+
 
 ### 
 ## 2.3 Requisitos não funcionais

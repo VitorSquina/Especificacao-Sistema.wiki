@@ -477,6 +477,10 @@ UC12 --> UC6 : <<extend>> <br>
 > @enduml<br>
 
 *Caso de Uso expandido Gerenciar vendas e estoque 2.2.2.1*<br>
+<br>
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/jP5HRjD048RVznI3U21vi4W2XSgje6be458fg3x1O4_I0NitxAwZjeG3S0p40mV9nPZrhen11V72HhAoyy_-C_FDYVDeVTlKwfw_eeQWh4rRkH8tb5NaUAtLiVCtDJrJM7hUihzvmRYssC0d1NAMHliBb8Te6Ui-LF0jmVHGVLORyMVFHgS7lJexwEwNfjNLmbXD5gQJBdIAvOUrZV7QMB.png?raw=true)
+<br>
 >@startuml<br>
 >!theme cloudscape-design<br>
 >style><br>

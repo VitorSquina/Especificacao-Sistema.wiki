@@ -205,6 +205,7 @@ UC12 --> UC6 : <<extend>> <br>
 ### 2.2.2.1 Caso de Uso expandido "
 <thead style="width: 25%; border: 2px solid black;">
   <th style="width: 25%; border: 2px solid black;">
+    Caso de Uso: Registrar e efetivar a compra <br>
     Atores: Cliente e Operador de Caixa;<br>
    Propósito: Registrar os itens para a compra;<br>
    Descrição: o cliente vai levar os itens ao caixa que serão registrados pelo operador de caixa totalizando o valor da venda e após o pagamento gerar o cupom fiscal e finalizar a operação:<br>
@@ -413,6 +414,65 @@ UC12 --> UC6 : <<extend>> <br>
 
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
+*Caso de Uso: Registrar e efetivar a compra<br>
+@startuml<br>
+!theme cloudscape-design<br>
+<style><br>
+activityDiagram {<br>
+FontName arial<br>
+FontSize 18<br>
+diamond {<br>
+BackgroundColor #007FFF<br>
+FontColor White<br>
+FontName arial<br>
+FontSize 25<br>
+}<br>
+arrow {<br>
+FontColor #FF0000<br>
+FontName arial<br>
+FontSize 15<br>
+}<br>
+partition {<br>
+FontSize 25<br>
+RoundCorner 10<br>
+BackgroundColor #F8F8FF<br>
+}<br>
+note {<br>
+FontColor #000000<br>
+LineColor #20B2AA<br>
+BackgroundColor transparent<br>
+}<br>
+}<br>
+document {<br>
+LineColor #000000<br>
+RoundCorner 30<br>
+}<br>
+</style><br>
+' --- Diagrama de Atividades ---<br>
+|Cliente(ator)|<br>
+start<br>
+partition SCL-SCMP{<br>
+:1 - Chegar no caixa para o atendimento;<br>
+:2 - Escanear os itens ;<br>
+|Cliente(ator)|<br>
+
+|Sistema|<br>
+:3 - Informar valor do pedido;<br>
+|Cliente(ator)|<br>
+:4 - Pagar o pedido;<br>
+if (consegue pagar?) then ([Sim])<br>
+|Sistema|<br>
+:5 - Fornecer cupom da venda;<br>
+else ([Não])<br>
+|Cliente(ator)|<br>
+stop<br>
+note right: Cliente desiste da compra<br>
+endif<br>
+<br>
+}<br>
+|Cliente(ator)|<br>
+stop<br>
+@enduml<br>
 ### 
 ## 2.3 Requisitos não funcionais
 ## 

@@ -414,65 +414,66 @@ UC12 --> UC6 : <<extend>> <br>
 
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
-*Caso de Uso: Registrar e efetivar a compra<br>
-@startuml<br>
-!theme cloudscape-design<br>
-<style><br>
-activityDiagram {<br>
-FontName arial<br>
-FontSize 18<br>
-diamond {<br>
-BackgroundColor #007FFF<br>
-FontColor White<br>
-FontName arial<br>
-FontSize 25<br>
-}<br>
-arrow {<br>
-FontColor #FF0000<br>
-FontName arial<br>
-FontSize 15<br>
-}<br>
-partition {<br>
-FontSize 25<br>
-RoundCorner 10<br>
-BackgroundColor #F8F8FF<br>
-}<br>
-note {<br>
-FontColor #000000<br>
-LineColor #20B2AA<br>
-BackgroundColor transparent<br>
-}<br>
-}<br>
-document {<br>
-LineColor #000000<br>
-RoundCorner 30<br>
-}<br>
-</style><br>
-' --- Diagrama de Atividades ---<br>
-|Cliente(ator)|<br>
-start<br>
-partition SCL-SCMP{<br>
-:1 - Chegar no caixa para o atendimento;<br>
-:2 - Escanear os itens ;<br>
-|Cliente(ator)|<br>
-
-|Sistema|<br>
-:3 - Informar valor do pedido;<br>
-|Cliente(ator)|<br>
-:4 - Pagar o pedido;<br>
-if (consegue pagar?) then ([Sim])<br>
-|Sistema|<br>
-:5 - Fornecer cupom da venda;<br>
-else ([Não])<br>
-|Cliente(ator)|<br>
-stop<br>
-note right: Cliente desiste da compra<br>
-endif<br>
+*Caso de Uso expandido Registrar e efetivar a compra 2.2.2.1<br>
+> @startuml <br>
+> !theme cloudscape-design <br>
+> <style> <br>
+> activityDiagram { <br>
+> FontName arial<br>
+> FontSize 18<br>
+> diamond {<br>
+> BackgroundColor #007FFF<br>
+> FontColor White<br>
+> FontName arial<br>
+> FontSize 25<br>
+> }<br>
+> arrow {<br>
+> FontColor #FF0000 <br>
+> FontName arial<br>
+> FontSize 15<br>
+> }<br>
+> partition {<br>
+> FontSize 25<br>
+> RoundCorner 10<br>
+> BackgroundColor #F8F8FF<br>
+> }<br>
+> note {<br>
+> FontColor #000000<br>
+> LineColor #20B2AA<br>
+> BackgroundColor transparent<br>
+> }<br>
+> }<br>
+> document {<br>
+> LineColor #000000<br>
+> RoundCorner 30<br>
+> }<br>
+> </style><br>
+> ' --- Diagrama de Atividades ---<br>
+> |Cliente(ator)|<br>
+> start<br>
+> partition SCL-SCMP{<br>
+> :1 - Chegar no caixa para o atendimento;<br>
+> :2 - Escanear os itens ;<br>
+> |Cliente(ator)|<br>
+> <br>
+> |Sistema|<br>
+> :3 - Informar valor do pedido;<br>
+> |Cliente(ator)|<br>
+> :4 - Pagar o pedido;<br>
+> if (consegue pagar?) then ([Sim])<br>
+> |Sistema|<br>
+> :5 - Fornecer cupom da venda;<br>
+> else ([Não])<br>
+> |Cliente(ator)|<br>
+> stop<br>
+> note right: Cliente desiste da compra<br>
+> endif<br>
+><br> 
+> }<br>
+> |Cliente(ator)|<br>
+> stop<br>
+> @enduml<br>
 <br>
-}<br>
-|Cliente(ator)|<br>
-stop<br>
-@enduml<br>
 ### 
 ## 2.3 Requisitos não funcionais
 ## 

@@ -538,7 +538,9 @@ UC12 --> UC6 : <<extend>> <br>
 *Caso de uso expandido: Gerenciar e criar promoções* 
 <br>
 <br>
-
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/TLBDRjD04BxlKopYG7AmS59AexI2fW4Zf5AXMe83uZ3rJf8HwzreTnnecpuD1vw09-YBCNQiu3IAz-3z-URxllbspoD3uAgqwXali4HTM5-PMC0I4uEHvawTHRwr-4P1mRGYldr7C0zGwdkLUSTN84KG26oppEaEzM2a347fdH7G1HG_vi5NpaozzK4_JzEJBCiQz6Rdwu8O3v8DZzM3WX.png?raw=true)
+<br>
+<br>
 >@startuml<br>
 >!theme cloudscape-design<br>
 ><style><br>

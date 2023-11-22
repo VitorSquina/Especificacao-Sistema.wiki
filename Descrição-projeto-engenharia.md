@@ -62,9 +62,9 @@ Desenvolvedor Full Stack, Analista de Banco de Dados, Engenheiro-Arquiteto de So
 ## 
 
 ### Operação em Computadores:
-### TODOS OS REQUISITOS DE HARDWARE VARIAM CONFORME AS NESCESSIDADES DO CLIENTE PODENDO SER INFERIORES OU SUPERIORES AS CITAS ABAIXO
+### GRANDE PARTE DOS REQUISITOS DE HARDWARE VARIAM CONFORME AS NESCESSIDADES DO CLIENTE PODENDO SER INFERIORES OU SUPERIORES AS CITAS ABAIXO
 
-Hardware: Processador Intel Core i3 10gen, 8 GB de RAM, disco rígido de 256 GB. Sistema Operacional: Windows 11,10,8,7 
+Hardware: Processador Intel Core i3 10gen, 8 GB de RAM, disco rígido de 256 GB. Sistema Operacional: Windows 11,10,8,7
 
 ## 
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
@@ -173,7 +173,7 @@ Descrição:<br>
 o Sitema de gerenciamento funciona apartir da entrada do cliente no estabelecimento, que vai Adicionar os itens para a compra e em seguida se locomover até o caixa para iniciar o pagamento, o caixa por sua vez ira escanear os itens e informar o valor total da venda para o cliente que vai efetivar o pagamento com isso efetivar a compra, após a venda ser finalizada ele é enviada para o gerente, que vai ser responsavel por gerenciar  as vendas juntamente com os pagamentos e gerenciar o estoque dos itens do estabelecimento, além de criar promoções e as gerenciar
 <br>
 <br>
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/uml.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/diagramas%20de%20casos%20de%20uso%20UML.png?raw=true)
 <br>
 @startuml
 actor Cliente as C<br>

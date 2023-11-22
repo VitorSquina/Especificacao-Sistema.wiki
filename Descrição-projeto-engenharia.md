@@ -17,8 +17,34 @@ XAXIM 10/10/2023
 # 1.INTRODUÇÃO
 
 ##  1.1 Resumo do Projeto (Descrição textual)
-O "SISTEMA DE GERENCIA DE VENDA- SGDV" se refere ao controle do processo de venda e gerenciamento de estoque.
-objetivo desse sistema é facilitar o processo de gerenciamento e administração de estabelecimentos.
+
+Visão Geral do "SISTEMA DE GERENCIAMENTO DE VENDA - SGDV":
+
+# Visão Geral do "SISTEMA DE GERENCIAMENTO DE VENDA - SGDV"
+
+O **SISTEMA DE GERENCIAMENTO DE VENDA - SGDV** é uma plataforma projetada para centralizar e otimizar o controle do processo de venda e o gerenciamento de estoque em estabelecimentos comerciais. Seu objetivo primordial é simplificar e aprimorar significativamente o processo de gerenciamento e administração de negócios, proporcionando uma solução integrada e eficiente.
+
+## Características Principais
+
+1. **Controle do Processo de Venda:**
+   O SGDV oferece uma abordagem abrangente para o controle do processo de venda, desde a criação de pedidos até a conclusão da transação. A interação entre as classes `Venda`, `ItemVenda`, `Cliente` e `SistemaGerenciaVenda` garante uma experiência fluida para os clientes, simplificando a realização de pedidos, pagamentos e organização da entrega.
+
+2. **Gerenciamento de Estoque:**
+   Uma funcionalidade essencial do SGDV é o gerenciamento de estoque, assegurando que os estabelecimentos comerciais mantenham níveis adequados de produtos. A classe `Estoque`, juntamente com `Produto`, permite o monitoramento em tempo real dos níveis de estoque, prevenindo a falta de produtos e garantindo a disponibilidade necessária.
+
+## Objetivos do Sistema
+
+1. **Facilitar o Gerenciamento Administrativo:**
+   O SGDV é projetado para simplificar as operações administrativas, oferecendo uma visão unificada das transações de venda e do estado do estoque. A classe `GerenciadorVendas` desempenha um papel crucial ao consolidar dados e fornecer informações valiosas para a administração, facilitando tomadas de decisão informadas.
+
+2. **Otimizar Processos de Pedidos:**
+   Ao facilitar a criação de pedidos e organizar a entrega de produtos, o sistema busca otimizar os processos operacionais. A classe `SistemaGerenciaVenda` coordena eficientemente as operações relacionadas a pedidos, promovendo uma interação eficaz entre clientes, produtos e vendas.
+
+3. **Promover Eficiência no Atendimento ao Cliente:**
+   Um dos principais focos do SGDV é melhorar a eficiência no atendimento ao cliente. Isso é alcançado através da simplificação do processo de compra, garantindo uma experiência positiva desde a seleção dos produtos até a entrega final.
+
+Em resumo, o **SISTEMA DE GERENCIAMENTO DE VENDA - SGDV** representa uma ferramenta essencial para estabelecimentos comerciais, proporcionando controle abrangente sobre as operações de venda e garantindo um gerenciamento eficiente de estoque. Ao alinhar-se aos objetivos de facilitar a administração e promover a eficiência, o SGDV contribui significativamente para o sucesso e aprimoramento contínuo de estabelecimentos comerciais.
+
 ## 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
 Uma combinação de DELPHI, e FIREBIRDY  para desenvolver um sistema viável e de rápido processamento. Hardware necessário: Um microcomputador equipado com i5 10gen com 16gb de memoria ram e 1 terabity de ssd.

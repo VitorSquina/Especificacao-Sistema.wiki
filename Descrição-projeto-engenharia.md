@@ -685,7 +685,8 @@ Cliente --* Venda : Realiza
 Produto -- Estoque : Compõe
 Venda -- ItemVenda : Contém
 Estoque "1" *-- "0..*" Produto : Gerencia
-@endumll
+GerenciadorVendas --* Venda : Gerencia
+@enduml
 ### 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
 ### 

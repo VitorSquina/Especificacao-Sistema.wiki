@@ -641,50 +641,51 @@ UC12 --> UC6 : <<extend>> <br>
 <br>
 @startuml
 class Produto {
-  - codigo: int
-  - nome: string
-  - preco: double
-  - quantidade_em_estoque: int
+  + codigo: int
+  + nome: string
+  + preco: double
+  + quantidade_em_estoque: int
 }
 
 class Cliente {
-  - id_cliente: int
-  - nome: string
-  - endereco: string
-  - email: string
+  + id_cliente: int
+  + nome: string
+  + endereco: string
+  + email: string
 }
 
 class Venda {
-  - codigo_venda: int
-  - cliente: Cliente
-  - itens_venda: ItemVenda[]
-  - data: string
-  - total: double
+  + codigo_venda: int
+  + cliente: Cliente
+  + itens_venda: ItemVenda[]
+  + data: string
+  + total: double
 }
 
 class ItemVenda {
-  - produto: Produto
-  - quantidade: int
+  + produto: Produto
+  + quantidade: int
 }
 
 class Estoque {
-  - produtos: Produto[]
+  + produtos: Produto[]
   + adicionar_produto(produto: Produto): void
   + remover_produto(produto: Produto): void
   + atualizar_quantidade_em_estoque(produto: Produto, nova_quantidade: int): void
 }
 
 class GerenciadorVendas {
-  - vendas: Venda[]
+  + vendas: Venda[]
   + realizar_venda(venda: Venda): void
   + calcular_total_vendas(): double
 }
 
-Produto --|> Estoque
-Venda "itens_venda" -|> ItemVenda
-Venda "cliente" o- Cliente
-Estoque -- GerenciadorVendas
-@enduml
+Produto --* ItemVenda : Contém
+Cliente --* Venda : Realiza
+Produto -- Estoque : Compõe
+Venda -- ItemVenda : Contém
+Estoque "1" *-- "0..*" Produto : Gerencia
+@endumll
 ### 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
 ### 

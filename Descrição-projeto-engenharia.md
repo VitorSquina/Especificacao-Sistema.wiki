@@ -506,7 +506,7 @@ UC12 --> UC6 : <<extend>> <br>
 *Caso de Uso expandido Gerenciar vendas e estoque 2.2.2.1*<br>
 <br>
 <br>
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/jP5HRjD048RVznI3U21vi4W2XSgje6be458fg3x1O4_I0NitxAwZjeG3S0p40mV9nPZrhen11V72HhAoyy_-C_FDYVDeVTlKwfw_eeQWh4rRkH8tb5NaUAtLiVCtDJrJM7hUihzvmRYssC0d1NAMHliBb8Te6Ui-LF0jmVHGVLORyMVFHgS7lJexwEwNfjNLmbXD5gQJBdIAvOUrZV7QMB.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/atividades%202.png?raw=true)
 <br>
 >@startuml<br>
 >!theme cloudscape-design<br>
@@ -564,7 +564,7 @@ UC12 --> UC6 : <<extend>> <br>
 *Caso de uso expandido: Gerenciar e criar promoções* 
 <br>
 <br>
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/TLBDRjD04BxlKopYG7AmS59AexI2fW4Zf5AXMe83uZ3rJf8HwzreTnnecpuD1vw09-YBCNQiu3IAz-3z-URxllbspoD3uAgqwXali4HTM5-PMC0I4uEHvawTHRwr-4P1mRGYldr7C0zGwdkLUSTN84KG26oppEaEzM2a347fdH7G1HG_vi5NpaozzK4_JzEJBCiQz6Rdwu8O3v8DZzM3WX.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/atividade%203.png?raw=true)
 <br>
 <br>
 >@startuml<br>

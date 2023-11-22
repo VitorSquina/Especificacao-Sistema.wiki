@@ -443,7 +443,7 @@ UC12 --> UC6 : <<extend>> <br>
 ### 
 ### 2.2.2.2 Modelagem UML do Caso de Uso expandido 
 *Caso de Uso expandido Registrar e efetivar a compra 2.2.2.1*<br>
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/TL71RXCn4BtxAmPn83cisAHKL4a5JGCh8PMg8WSEYCF8dcmirfwLxGsK95_3f_1ZZ9EL25fgd-nvxysRDpSnOKYTQzIpj257e1lkJDJOKc4esjghwvWU6tgZK2UxjUdndSKwe8ETgjYdUnGI1elDyRcoFmacLyfOTEoDW6vHVwi3TzuikU40pyloTLLLH_Jfv_F69d.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/atividades%201.png?raw=true)
 > @startuml <br>
 > !theme cloudscape-design <br>
 > <style> <br>

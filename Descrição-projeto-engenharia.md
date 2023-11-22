@@ -612,6 +612,7 @@ UC12 --> UC6 : <<extend>> <br>
 ## 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
 ![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/modelo%20de%20clasificacao.png?raw=true)
+<br>
 @startuml
 class Produto {
   - codigo: int

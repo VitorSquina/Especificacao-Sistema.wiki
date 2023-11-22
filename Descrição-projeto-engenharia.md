@@ -611,6 +611,52 @@ UC12 --> UC6 : <<extend>> <br>
 ## 2.4 Objetos/Classes
 ## 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
+@startuml
+class Produto {
+  - codigo: int
+  - nome: string
+  - preco: double
+  - quantidade_em_estoque: int
+}
+
+class Cliente {
+  - id_cliente: int
+  - nome: string
+  - endereco: string
+  - email: string
+}
+
+class Venda {
+  - codigo_venda: int
+  - cliente: Cliente
+  - itens_venda: ItemVenda[]
+  - data: string
+  - total: double
+}
+
+class ItemVenda {
+  - produto: Produto
+  - quantidade: int
+}
+
+class Estoque {
+  - produtos: Produto[]
+  + adicionar_produto(produto: Produto): void
+  + remover_produto(produto: Produto): void
+  + atualizar_quantidade_em_estoque(produto: Produto, nova_quantidade: int): void
+}
+
+class GerenciadorVendas {
+  - vendas: Venda[]
+  + realizar_venda(venda: Venda): void
+  + calcular_total_vendas(): double
+}
+
+Produto --|> Estoque
+Venda "itens_venda" -|> ItemVenda
+Venda "cliente" o- Cliente
+Estoque -- GerenciadorVendas
+@enduml
 ### 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
 ### 

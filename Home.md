@@ -177,43 +177,43 @@ o Sitema de gerenciamento funciona apartir da entrada do cliente no estabelecime
 <br>
 ![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/casos%20de%20uso%20atualizado.png?raw=true)
 <br>
-@startuml
-!theme blueprint
-actor Cliente as C
-actor Caixa as CX
-actor Gerente as G
+@startuml<br>
+!theme blueprint<br>
+actor Cliente as C<br>
+actor Caixa as CX<br>
+actor Gerente as G<br>
 
-rectangle "Sistema de Venda" {
-  usecase "Acessar Estabelecimento" as UC1
-  usecase "Iniciar Compra" as UC2
-  usecase "Adicionar Itens ao Carrinho" as UC3
-  usecase "Iniciar Pagamento" as UC4
-  usecase "Escanear os Itens" as UC5
-  usecase "Informar total da venda" as UC6
-  usecase "Efetivar o pagamento" as UC7
-  usecase "Efetivar a compra" as UC8
-  usecase "Gerenciar vendas" as UC9
-  usecase "Gerenciar pagamentos" as UC10
-  usecase "Gerenciar estoques" as UC11
-  usecase "Cria Promoções" as UC12
-  usecase "Gerencia Promoções" as UC13
-}
+rectangle "Sistema de Venda" {<br>
+  usecase "Acessar Estabelecimento" as UC1<br>
+  usecase "Iniciar Compra" as UC2<br>
+  usecase "Adicionar Itens ao Carrinho" as UC3<br>
+  usecase "Iniciar Pagamento" as UC4<br>
+  usecase "Escanear os Itens" as UC5<br>
+  usecase "Informar total da venda" as UC6<br>
+  usecase "Efetivar o pagamento" as UC7<br>
+  usecase "Efetivar a compra" as UC8<br>
+  usecase "Gerenciar vendas" as UC9<br>
+  usecase "Gerenciar pagamentos" as UC10<br>
+  usecase "Gerenciar estoques" as UC11<br>
+  usecase "Cria Promoções" as UC12<br>
+  usecase "Gerencia Promoções" as UC13<br>
+}<br>
 
-C -- UC1
-C -- UC2
-C -- UC3
-C -- UC7
-CX -- UC5
-CX -- UC4
-UC4 ..> UC5 : <<include>>
-UC4 <.. UC6 : <<include>>
-UC6 <.. UC7 : <<include>>
-UC7 <.. UC8 : <<include>>
-G -- UC9
-G -- UC10
-G -- UC11
-G -- UC12
-UC12 <.. UC13 : <<include>>
+C -- UC1<br>
+C -- UC2<br>
+C -- UC3<br>
+C -- UC7<br>
+CX -- UC5<br>
+CX -- UC4<br>
+UC4 ..> UC5 : <<include>><br>
+UC4 <.. UC6 : <<include>><br>
+UC6 <.. UC7 : <<include>><br>
+UC7 <.. UC8 : <<include>><br>
+G -- UC9<br>
+G -- UC10<br>
+G -- UC11<br>
+G -- UC12<br>
+UC12 <.. UC13 : <<include>><br>
 @enduml
 
 <br>

@@ -175,50 +175,46 @@ Descrição:<br>
 o Sitema de gerenciamento funciona apartir da entrada do cliente no estabelecimento, que vai Adicionar os itens para a compra e em seguida se locomover até o caixa para iniciar o pagamento, o caixa por sua vez ira escanear os itens e informar o valor total da venda para o cliente que vai efetivar o pagamento com isso efetivar a compra, após a venda ser finalizada ele é enviada para o gerente, que vai ser responsavel por gerenciar  as vendas juntamente com os pagamentos e gerenciar o estoque dos itens do estabelecimento, além de criar promoções e as gerenciar
 <br>
 <br>
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/diagramas%20de%20casos%20de%20uso%20UML.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/casos%20de%20uso%20atualizado.png?raw=true)
 <br>
 @startuml
-actor Cliente as C<br>
-actor Caixa as CX<br>
-actor Gerente as G<br>
+!theme blueprint
+actor Cliente as C
+actor Caixa as CX
+actor Gerente as G
 
-rectangle "Sistema de Venda" {<br>
-  usecase "Acessar Estabelecimento" as UC1<br>
-  usecase "Iniciar Compra" as UC2<br>
-  usecase "Adicionar Itens ao Carrinho" as UC3<br>
-  usecase "Iniciar Pagamento" as UC4<br>
-  usecase "Escanear os Itens" as UC5<br>
-  usecase "Informar total da venda" as UC6<br>
-  usecase "Efetivar o pagamento" as UC7<br>
-  usecase "Efetivar a compra" as UC8<br>
-  usecase "Gerenciar vendas" as UC9<br>
-  usecase "Gerenciar pagamentos" as UC10<br>
-  usecase "Gerenciar estoques" as UC11<br>
-  usecase "Cria Promoções" as UC12<br>
-  usecase "Gerencia Promoções" as UC13<br>
+rectangle "Sistema de Venda" {
+  usecase "Acessar Estabelecimento" as UC1
+  usecase "Iniciar Compra" as UC2
+  usecase "Adicionar Itens ao Carrinho" as UC3
+  usecase "Iniciar Pagamento" as UC4
+  usecase "Escanear os Itens" as UC5
+  usecase "Informar total da venda" as UC6
+  usecase "Efetivar o pagamento" as UC7
+  usecase "Efetivar a compra" as UC8
+  usecase "Gerenciar vendas" as UC9
+  usecase "Gerenciar pagamentos" as UC10
+  usecase "Gerenciar estoques" as UC11
+  usecase "Cria Promoções" as UC12
+  usecase "Gerencia Promoções" as UC13
 }
 
-C --> UC1<br>
-UC1 ..> UC2  : <<include>>
-<br>
-UC2 ..> UC3 : <<include>> <br>
-UC3 ..> UC4 : <<include>> <br>
-UC4 ..> CX : <<include>> <br>
-CX --> UC5 : <<extend>> <br>
-UC5 ..> UC6 : <<include>> <br>
-UC6 ..> UC7 : <<extend>> <br>
-C --> UC7 : <<extend>> <br>
-UC7 ..> UC8 : <<include>> <br>
-
-G --> UC9 : <<extend>> <br>
-UC9 ..> UC10 : <<include>> <br>
-UC10 ..> UC11 : <<include>> <br>
-G --> UC12 : <<include>> <br>
-
-UC12 --> UC13 : <<include>> <br>
-UC12 --> UC6 : <<extend>> <br>
+C -- UC1
+C -- UC2
+C -- UC3
+C -- UC7
+CX -- UC5
+CX -- UC4
+UC4 ..> UC5 : <<include>>
+UC4 <.. UC6 : <<include>>
+UC6 <.. UC7 : <<include>>
+UC7 <.. UC8 : <<include>>
+G -- UC9
+G -- UC10
+G -- UC11
+G -- UC12
+UC12 <.. UC13 : <<include>>
 @enduml
-
 
 <br>
 

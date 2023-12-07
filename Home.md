@@ -635,55 +635,67 @@ UC12 <.. UC13 : <<include>><br>
 ## 2.4 Objetos/Classes
 ## 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)]
-![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/modelo%20de%20classes.png?raw=true)
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/modeloClassesFinal.png?raw=true)
+<br>
 @startuml
+!theme blueprint
 class Produto {
   + codigo: int
-  + nome: string
+  + descrição: string
   + preco: double
-  + quantidade_em_estoque: int
+  + quantidadeEmEstoque: double
 }
 
 class Cliente {
-  + id_cliente: int
+  + idCliente: int
   + nome: string
   + endereco: string
   + email: string
+  + telefone: string
 }
 
-class Venda {
-  + codigo_venda: int
+class Compra {
+  + codigoVenda: int
   + cliente: Cliente
-  + itens_venda: ItemVenda[]
+  + itensVenda: list<produtos>
   + data: string
-  + total: double
+  + totalVenda: double
 }
 
-class ItemVenda {
-  + produto: Produto
-  + quantidade: int
+class Pagamento{
+  + totalPagamento: totalVenda
+  + pagamentoEfetuado: bool
 }
 
 class Estoque {
-  + produtos: Produto[]
-  + adicionar_produto(produto: Produto): void
-  + remover_produto(produto: Produto): void
-  + atualizar_quantidade_em_estoque(produto: Produto, nova_quantidade: int): void
+  + produtos: Produto
+  + necessitaCompra: bool;
 }
 
-class GerenciadorVendas {
-  + vendas: Venda[]
-  + realizar_venda(venda: Venda): void
-  + calcular_total_vendas(): double
+class GerenteVenda {
+  + analizarValorVenda: double
+  + analizaQuantidadeVendida: double
+  + verificaValores: double
+  
 }
 
-Produto --* ItemVenda : Contém
-Cliente --* Venda : Realiza
-Produto -- Estoque : Compõe
-Venda -- ItemVenda : Contém
-Estoque "1" *-- "0..*" Produto : Gerencia
-GerenciadorVendas --* Venda : Gerencia
-@enduml
+class GerenteEstoque {
+  + analizaQuantidadeEstoque: double
+  + analizaNecessidadeCompra: bool
+}
+
+
+Cliente "1..*"--"1" Compra<br>
+GerenteVenda"1" -- "0..*"Compra<br>
+Estoque -- GerenteEstoque:< Controla<br>
+Compra -- Pagamento:< Compõe<br>
+Cliente "1..*" -- "1"Pagamento:> Efetua<br>
+Produto "1..*" -- "1" Estoque :> Compõe<br>
+Produto"0..*" --"1" Cliente<br>
+Produto"1..*" -- "1" Compra:> Compõe<br>
+GerenteVenda -- Pagamento:> Controla<br>
+GerenteEstoque -- Compra<br>
+@enduml<br>
 ### 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso)
 ### 

@@ -704,7 +704,17 @@ GerenteEstoque -- Compra<br>
 ### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das associações, Multiplicidades, Atributos e Métodos)
 ### 
 # 3 Análise de UCP
-
-
-
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela1.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela2.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela3.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela4.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela5.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela6.png?raw=true)
+<br>
+![](https://github.com/VitorSquina/Especificacao-Sistema/blob/main/tela7.png?raw=true)
 
